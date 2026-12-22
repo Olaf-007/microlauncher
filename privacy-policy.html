@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — MicroLauncher</title>
+  <style>
+    :root { color-scheme: dark; }
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: #000000;
+      color: #f2f2f2;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main { max-width: 720px; margin: 0 auto; }
+    h1 { font-weight: 300; font-size: 2rem; margin-bottom: 0.25rem; }
+    h2 { font-weight: 500; font-size: 1.15rem; margin-top: 2rem; color: #ffffff; }
+    p, li { color: #cfcfcf; }
+    .meta { color: #888888; font-size: 0.9rem; margin-bottom: 2rem; }
+    code {
+      background: #141414;
+      border: 1px solid #2a2a2a;
+      border-radius: 4px;
+      padding: 2px 6px;
+      color: #ffffff;
+      font-size: 0.9em;
+    }
+    hr { border: 0; border-top: 1px solid #222222; margin: 2rem 0; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Privacy Policy — MicroLauncher</h1>
+    <div class="meta">
+      Effective Date: December 22, 2026 &middot; Package ID: <code>com.microlauncher.launcher</code>
+    </div>
+
+    <h2>1. Overview</h2>
+    <p>
+      MicroLauncher is a pure-black minimalist Android home launcher designed to reduce distraction
+      and support mindful phone usage. <strong>MicroLauncher does not collect, store externally,
+      sell, or share any personal data.</strong> All preferences, pinned apps, custom gestures, and
+      focus timer configurations remain strictly on your device.
+    </p>
+
+    <h2>2. Data Collection &amp; Third Parties</h2>
+    <ul>
+      <li><strong>Personal data collected:</strong> None.</li>
+      <li><strong>Analytics, crash trackers, or ads:</strong> None.</li>
+      <li><strong>Network transmission:</strong> MicroLauncher does not send your installed app list, usage habits, gestures, or settings to any server or third party.</li>
+    </ul>
+
+    <h2>3. Permissions Used (On-Device Only)</h2>
+    <ul>
+      <li><strong>Installed Apps (<code>QUERY_ALL_PACKAGES</code>):</strong> Used solely on-device to list, search, categorize, and launch apps installed on your phone.</li>
+      <li><strong>Accessibility Service (<code>BIND_ACCESSIBILITY_SERVICE</code> — Optional, User Opt-In):</strong>
+        Activated only after you review the in-app prominent disclosure dialog and manually enable it in Android Settings.
+        MicroLauncher observes only the active foreground app package name (<code>canRetrieveWindowContent="false"</code>) to:
+        <ul>
+          <li>Run Mindful Focus pause prompts, session timers, and the movable remaining-time bar;</li>
+          <li>Apply optional per-app Monochrome (grayscale) mode;</li>
+          <li>Execute user-triggered Lock Screen and Expand Notifications gestures.</li>
+        </ul>
+        MicroLauncher never reads screen content, messages, passwords, or keystrokes, and never transmits Accessibility data off your device.
+      </li>
+      <li><strong>Display Over Other Apps (<code>SYSTEM_ALERT_WINDOW</code> — Optional):</strong> Used as an overlay fallback to display the movable Mindful Focus remaining-time indicator above timed apps.</li>
+      <li><strong>Uninstall Packages (<code>REQUEST_DELETE_PACKAGES</code>):</strong> Used only when you choose Uninstall from an app's long-press menu to open Android's system uninstall dialog.</li>
+      <li><strong>Hardware Monochrome (<code>WRITE_SECURE_SETTINGS</code> — Optional, User-Granted via ADB):</strong> Used only if you manually grant it from a computer via ADB to toggle Android's built-in display grayscale filter for selected apps.</li>
+    </ul>
+
+    <h2>4. Data Storage &amp; Deletion</h2>
+    <p>
+      All settings are stored locally inside Android's private app storage. Uninstalling MicroLauncher
+      or clearing its app storage in Android Settings permanently removes all local data.
+    </p>
+
+    <h2>5. Contact</h2>
+    <p>
+      Questions about this Privacy Policy? Contact: <strong>[YOUR_SUPPORT_EMAIL]</strong>
+    </p>
+  </main>
+</body>
+</html>
